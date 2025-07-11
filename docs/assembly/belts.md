@@ -32,7 +32,7 @@ Now we can secure the belts. Note that if the belts are removed later, the hoten
 
 1. Locate the upper right belt catch on the Front module.
 2. Take the end of a length of belt and face the ribs away from the X axis extrusion (towards the front of the printer). 
-3. Slide 25-50cm (1-2") of the belt end through the *rear* hole for the belt catch.
+3. Slide 25-50mm (1-2") of the belt end through the *rear* hole for the belt catch.
 4. Take the end of belt loop and fold it forward, then slip it out through the *forward* hole for the belt.
 5. Draw some extra slack on the belt to keep it from slipping out easily; 10mm or more is plenty.
 6. Using the second belt, repeat steps 1-4 with the lower belt catch. Leave *the same amount of excess belt*; the ends should be even.
